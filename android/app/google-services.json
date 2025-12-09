@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "440864589926",
+    "project_id": "dumbbells-2df52",
+    "storage_bucket": "dumbbells-2df52.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:440864589926:android:021a8b96b0fd33561c05a7",
+        "android_client_info": {
+          "package_name": "com.example.dumbbells"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "440864589926-oa2d3569vpo5e6n1uvupf7aksb7113v6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.dumbbells",
+            "certificate_hash": "b28908c0e5acb4f4d50d316a8db54fe783fc20b0"
+          }
+        },
+        {
+          "client_id": "440864589926-bumos2l5eajlg0fa2cd1q6a37fiqkm57.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWcR8L5hcNashQTHzXBEn3kvT4qVFUM04"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "440864589926-bumos2l5eajlg0fa2cd1q6a37fiqkm57.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

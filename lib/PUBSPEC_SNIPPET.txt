@@ -1,0 +1,10 @@
+
+# Add dependencies to your pubspec.yaml under dependencies:
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^2.10.0
+  firebase_auth: ^4.6.0
+  google_sign_in: ^6.1.0
+  shared_preferences: ^2.1.0
+# adjust versions to latest compatible ones from pub.dev
